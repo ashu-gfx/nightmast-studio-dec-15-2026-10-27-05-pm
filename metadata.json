@@ -1,0 +1,6 @@
+{
+  "name": "Nightmast Studio",
+  "description": "Interactive 3D broadcast tower experience for Nightmast Studio in Hobart, Tasmania — Open After Dark.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
